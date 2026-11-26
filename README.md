@@ -1,4 +1,4 @@
-# ANB Keepalive
+# NetAlive
 
 Auto-login script for captive portal networks. Keeps your session alive by automatically re-authenticating after a timeout period.
 
@@ -21,8 +21,8 @@ Built with Selenium to automate the login process on institutional captive porta
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/anb-keepalive.git
-cd anb-keepalive
+git clone https://github.com/YOUR_USERNAME/netalive.git
+cd netalive
 pip install -r requirements.txt
 ```
 
@@ -39,7 +39,7 @@ export PORTAL_PASSWORD="your_password"
 Then run the script:
 
 ```bash
-python anb_keepalive.py
+python netalive.py
 ```
 
 To run in headless mode (no browser window), uncomment the `--headless` line in the script.

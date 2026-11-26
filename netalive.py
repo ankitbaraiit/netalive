@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-ANB Keepalive - Auto-login script for captive portal
+NetAlive - Auto-login script for captive portal
 Keeps session alive and re-logins after timeout
 """
 
