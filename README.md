@@ -21,7 +21,7 @@ Built with Selenium to automate the login process on institutional captive porta
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/netalive.git
+git clone https://github.com/ankitbaraiit/netalive.git
 cd netalive
 pip install -r requirements.txt
 ```
